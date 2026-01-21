@@ -8,7 +8,7 @@ import lombok.NoArgsConstructor;
 import java.math.BigDecimal;
 
 @Entity
-@Table(name = "itens_pedido")
+@Table(name = "TC_ITEM_PEDIDO")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
